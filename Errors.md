@@ -196,49 +196,49 @@ This error message occurs after removing the the `path host_genome` in the proce
 
 This error message occurs after removing the `--reference-db host_genome` in `kneaddata` 
 
-Uploading local `bin` scripts folder to az://orange/tmp/a6/bcc6073bec733a7b4b193794a9814a/bin
-[ERR1713346, [/retrievefastq/ERR1713346/ERR1713346_1.fastq.gz, /retrievefastq/ERR1713346/ERR1713346_2.fastq.gz]]
-[02/b3c0b0] Submitted process > QC (Kneaddata on ERR1713346)
-[66/3bdcc0] Submitted process > FASTQC (FASTQC on ERR1713346)
-ERROR ~ Error executing process > 'QC (Kneaddata on ERR1713346)'
+`Uploading local `bin` scripts folder to az://orange/tmp/a6/bcc6073bec733a7b4b193794a9814a/bin`
+`[ERR1713346, [/retrievefastq/ERR1713346/ERR1713346_1.fastq.gz, /retrievefastq/ERR1713346/ERR1713346_2.fastq.gz]]`
+`[02/b3c0b0] Submitted process > QC (Kneaddata on ERR1713346)`
+`[66/3bdcc0] Submitted process > FASTQC (FASTQC on ERR1713346)`
+`ERROR ~ Error executing process > 'QC (Kneaddata on ERR1713346)'`
 
-Caused by:
-  Process `QC (Kneaddata on ERR1713346)` terminated with an error exit status (1)
+`Caused by:`
+  `Process `QC (Kneaddata on ERR1713346)` terminated with an error exit status (1)`
 
-Command executed:
+`Command executed:`
 
-  kneaddata -i1 ERR1713346_1.fastq.gz -i2 ERR1713346_2.fastq.gz     --threads 8 	--output . 	--bypass-trim
+  `kneaddata -i1 ERR1713346_1.fastq.gz -i2 ERR1713346_2.fastq.gz     --threads 8 	--output . 	--bypass-trim`
   
-  mkdir -p kneaddata_logs
-  mv ERR1713346_1_kneaddata.log kneaddata_logs/
+  `mkdir -p kneaddata_logs`
+  `mv ERR1713346_1_kneaddata.log kneaddata_logs/`
 
-Command exit status:
-  1
+`Command exit status:`
+  `1`
 
-Command output:
-  Decompressing gzipped file ...
+`Command output:`
+  `Decompressing gzipped file ...`
   
-  Decompressing gzipped file ...
+  `Decompressing gzipped file ...`
   
-  Reformatting file sequence identifiers ...
+  `Reformatting file sequence identifiers ...`
   
-  Reformatting file sequence identifiers ...
+  `Reformatting file sequence identifiers ...`
   
-  Initial number of reads ( /mnt/batch/tasks/workitems/job-101f51bdea810a457fef-QC/job-1/nf-02b3c0b0a2d436eb29a216b10ec57dd0/wd/reformatted_identifierskxgtnfmc_decompressed_7533av6e_ERR1713346_1 ): 28198167.0
-  Initial number of reads ( /mnt/batch/tasks/workitems/job-101f51bdea810a457fef-QC/job-1/nf-02b3c0b0a2d436eb29a216b10ec57dd0/wd/reformatted_identifiersn02wwxff_decompressed_ev4mllp8_ERR1713346_2 ): 28198167.0
-  Bypass trimming
-  Total reads after trimming ( /mnt/batch/tasks/workitems/job-101f51bdea810a457fef-QC/job-1/nf-02b3c0b0a2d436eb29a216b10ec57dd0/wd/reformatted_identifierskxgtnfmc_decompressed_7533av6e_ERR1713346_1 ): 28198167.0
-  Total reads after trimming ( /mnt/batch/tasks/workitems/job-101f51bdea810a457fef-QC/job-1/nf-02b3c0b0a2d436eb29a216b10ec57dd0/wd/reformatted_identifiersn02wwxff_decompressed_ev4mllp8_ERR1713346_2 ): 28198167.0
+  `Initial number of reads ( /mnt/batch/tasks/workitems/job-101f51bdea810a457fef-QC/job-1/nf-02b3c0b0a2d436eb29a216b10ec57dd0/wd/reformatted_identifierskxgtnfmc_decompressed_7533av6e_ERR1713346_1 ): 28198167.0`
+  `Initial number of reads ( /mnt/batch/tasks/workitems/job-101f51bdea810a457fef-QC/job-1/nf-02b3c0b0a2d436eb29a216b10ec57dd0/wd/reformatted_identifiersn02wwxff_decompressed_ev4mllp8_ERR1713346_2 ): 28198167.0`
+  `Bypass trimming`
+  `Total reads after trimming ( /mnt/batch/tasks/workitems/job-101f51bdea810a457fef-QC/job-1/nf-02b3c0b0a2d436eb29a216b10ec57dd0/wd/reformatted_identifierskxgtnfmc_decompressed_7533av6e_ERR1713346_1 ): 28198167.0`
+  `Total reads after trimming ( /mnt/batch/tasks/workitems/job-101f51bdea810a457fef-QC/job-1/nf-02b3c0b0a2d436eb29a216b10ec57dd0/wd/reformatted_identifiersn02wwxff_decompressed_ev4mllp8_ERR1713346_2 ): 28198167.0`
 
-Command error:
-  ERROR: Unable to write file: /mnt/batch/tasks/workitems/job-101f51bdea810a457fef-QC/job-1/nf-02b3c0b0a2d436eb29a216b10ec57dd0/wd/reformatted_identifierskxgtnfmc_decompressed_7533av6e_ERR1713346_1
+`Command error:`
+  `ERROR: Unable to write file: /mnt/batch/tasks/workitems/job-101f51bdea810a457fef-QC/job-1/nf-02b3c0b0a2d436eb29a216b10ec57dd0/wd/reformatted_identifierskxgtnfmc_decompressed_7533av6e_ERR1713346_1`
 
-Work dir:
-  az://orange/02/b3c0b0a2d436eb29a216b10ec57dd0
+`Work dir:`
+  `az://orange/02/b3c0b0a2d436eb29a216b10ec57dd0`
 
-Tip: view the complete command output by changing to the process work dir and entering the command `cat .command.out`
+`Tip: view the complete command output by changing to the process work dir and entering the command `cat .command.out``
 
- -- Check '.nextflow.log' file for details
-Oops .. something went wrong
-WARN: Killing running tasks (1)
-WARN: Graphviz is required to render the execution DAG in the given format -- See http://www.graphviz.org for more info.
+ `-- Check '.nextflow.log' file for details`
+`Oops .. something went wrong`
+`WARN: Killing running tasks (1)`
+`WARN: Graphviz is required to render the execution DAG in the given format -- See http://www.graphviz.org for more info.`
