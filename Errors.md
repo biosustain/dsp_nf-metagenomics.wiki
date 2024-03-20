@@ -140,6 +140,48 @@ In these parameters I have:
 `WARN: Killing running tasks (1)`
 `WARN: Graphviz is required to render the execution DAG in the given format -- See http://www.graphviz.org for more info.`
 
-### 3) Next step
-
 Given this error `ERROR ~ Error executing process > 'BUILD_HOST_DB'` the next step will be to implement a process to avoid a guest otherwise upload a "random" host so that the pipeline works.
+
+## Error 3
+
+### 1) run the main.nf
+`nextflow run main.nf -profile az_test -w az://orange -ansi-log false -resume -with-dag dag.png
+
+### 2) Error message
+
+This error message occurs after removing the the `path host_genome` in the process QC and `index_ch` in the workflow. 
+
+`Uploading local `bin` scripts folder to az://orange/tmp/23/dad1ed88a062a6145c22ec05e6737f/bin`
+`[ERR1713346, [/retrievefastq/ERR1713346/ERR1713346_1.fastq.gz, /retrievefastq/ERR1713346/ERR1713346_2.fastq.gz]]`
+`[cb/2c4805] Submitted process > QC (Kneaddata on ERR1713346)`
+`[47/802ddf] Submitted process > FASTQC (FASTQC on ERR1713346)`
+`ERROR ~ Error executing process > 'QC (Kneaddata on ERR1713346)'`
+
+`Caused by:`
+  `Process `QC (Kneaddata on ERR1713346)` terminated with an error exit status (1)`
+
+`Command executed:`
+
+  `kneaddata -i1 ERR1713346_1.fastq.gz -i2 ERR1713346_2.fastq.gz     --threads 8 	--reference-db host_genome 	--output . 	--bypass-trim`
+  
+  `mkdir -p kneaddata_logs`
+  `mv ERR1713346_1_kneaddata.log kneaddata_logs/`
+
+`Command exit status:`
+  `1`
+
+`Command output:`
+  `(empty)`
+
+`Command error:`
+  `ERROR: Unable to find bowtie2 index files in directory: /mnt/batch/tasks/workitems/job-a610daf13c7b00a23b53-QC/job-1/nf-cb2c480510c58ed288542f0398cae3ef/wd/host_genome`
+
+`Work dir:`
+  `az://orange/cb/2c480510c58ed288542f0398cae3ef`
+
+`Tip: you can replicate the issue by changing to the process work dir and entering the command `bash .command.run``
+
+ `-- Check '.nextflow.log' file for details`
+`Oops .. something went wrong`
+`WARN: Killing running tasks (1)`
+`WARN: Graphviz is required to render the execution DAG in the given format -- See http://www.graphviz.org for more info.`
